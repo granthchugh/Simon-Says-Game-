@@ -1,0 +1,23 @@
+#  Simon Says Game
+
+A fun and interactive memory game built with **HTML**, **CSS**, and **JavaScript**, designed to test your ability to follow color sequences using the **DOM**.
+
+##  How to Play
+
+1. **Press any key** to start the game.
+2. Watch carefully as the colored buttons **flash in sequence**.
+3. **Repeat the exact sequence** by clicking the buttons in the correct order.
+4. With each correct level, a new color is added to the pattern.
+5. **One wrong move ends the game!** Try again and beat your high score!
+
+---
+
+##  Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
+- DOM Manipulation
+
+---
+
